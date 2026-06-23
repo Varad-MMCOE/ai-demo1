@@ -1,4 +1,5 @@
 print("Added from local repository")
 print("This is added locally")
 print("This is a test for merge conflict")
-print("demo demo demo")sss
+print("This line is added on github")
+print('Test test test test')
